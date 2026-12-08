@@ -9,6 +9,7 @@ __pycache__/
 # Secrets (never commit these)
 .env
 *.pem
+*.key
 .aws/
 
 # OS and editor files
