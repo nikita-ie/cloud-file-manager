@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cloud File Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Cloud File Manager</h1>
+    <p class="subtitle">Files are stored in AWS S3</p>
+
+    <section class="card">
+      <h2>Upload a file</h2>
+      <div class="upload-row">
+        <input type="file" id="fileInput" />
+        <button id="uploadBtn">Upload</button>
+      </div>
+      <p id="message" class="message"></p>
+    </section>
+
+    <section class="card">
+      <h2>Your files</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Size</th>
+            <th>Uploaded</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="fileList"></tbody>
+      </table>
+      <p id="emptyState" class="empty" hidden>No files yet.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
